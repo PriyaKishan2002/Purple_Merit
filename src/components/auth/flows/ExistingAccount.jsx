@@ -1,5 +1,5 @@
 import { useState } from "react";
-import backArrow from "../../../assets/icons/BackArrow.svg";
+import backArrow from "../../../assets/icons/backarrow.svg";
 import passwordVisibility from "../../../assets/icons/Password_visibility.svg";
 import errorIcon from '../../../assets/icons/Error.svg'
 

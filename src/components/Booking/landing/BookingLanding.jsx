@@ -1,6 +1,6 @@
 import trendarrow from "../../../assets/common/ArrowUpRight.svg";
 import handshake from "../../../assets/common/Handshake.svg";
-import calendar from '../../../assets/common/vector.svg'
+import calendar from "../../../assets/common/Vector.svg";
 export default function BookingLanding({ onNavigate }) {
   return (
     <div className="px-10 pb-12 pt-8">

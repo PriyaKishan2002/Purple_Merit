@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { registerUser } from "../../../data/sampUsers.js";
 import errorIcon from "../../../assets/icons/Error.svg";
-import backArrow from "../../../assets/icons/BackArrow.svg";
+import backArrow from "../../../assets/icons/backarrow.svg";
 import passwordVisibility from "../../../assets/icons/Password_visibility.svg";
 
 export default function NewAccount({ email, onBack, onEditEmail, onCreate }) {

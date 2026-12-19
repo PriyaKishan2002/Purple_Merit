@@ -1,6 +1,5 @@
 import { useState } from 'react'
-import backArrow from '../../../assets/icons/BackArrow.svg'
-
+import backArrow from "../../../assets/icons/backarrow.svg";
 export default function ForgotPassword({ email, onBack, onLogin }) {
   const [sent, setSent] = useState(false)
 

@@ -1,6 +1,6 @@
 
 import { useRef, useState } from 'react'
-import backArrow from '../../../assets/icons/BackArrow.svg'
+import backArrow from "../../../assets/icons/backarrow.svg";
 import errorIcon from '../../../assets/icons/Error.svg'
 
 export default function OtpVerification({ phone, onBack, onVerify }) {
